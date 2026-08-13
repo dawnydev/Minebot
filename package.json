@@ -6,10 +6,9 @@
     "start": "node bot.js"
   },
   "dependencies": {
-    "mineflayer": "^4.20.0",
-    "prismarine-viewer": "^2.10.0",
-    "express": "^4.21.0",
-    "canvas": "^3.2.3"
+    "mineflayer": "latest",
+    "prismarine-viewer": "latest",
+    "express": "latest",
+    "canvas": "latest"
   }
 }
-
